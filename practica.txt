@@ -1,0 +1,7 @@
+Practicando con Git y GitHub.
+
+Nombre: Karen
+Curso: Open source
+Fecha: 111/12/2026
+
+Estoy aprendiendo a usar control de versiones.
